@@ -1,0 +1,5 @@
+index.html
+	•	styles.css
+	•	netlify.toml
+	•	netlify/functions/fare-calc.mjs
+	•	netlify/functions/resident-verify-confirm.mjs
